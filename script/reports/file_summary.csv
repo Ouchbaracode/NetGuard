@@ -1,0 +1,9 @@
+file,rows,cols,nan_cells,inf_cells,duplicate_rows,non_numeric_cols_before_cast,n_labels
+Friday-WorkingHours-Afternoon-DDos,225745,79,4,64,2633,0,2
+Friday-WorkingHours-Afternoon-PortScan,286467,79,15,727,72353,0,2
+Friday-WorkingHours-Morning,191033,79,28,216,6901,0,2
+Monday-WorkingHours,529918,79,64,810,27012,0,1
+Thursday-WorkingHours-Afternoon-Infilteration,288602,79,18,396,35656,0,2
+Thursday-WorkingHours-Morning-WebAttacks,170366,79,20,250,6092,0,4
+Tuesday-WorkingHours,445909,79,201,327,24089,0,3
+Wednesday-workingHours,692703,79,1008,1586,81948,0,6

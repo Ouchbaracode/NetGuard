@@ -1,0 +1,42 @@
+{
+  "n_files": 8,
+  "total_rows": 2830743,
+  "n_features": 78,
+  "schema_consistent": true,
+  "n_classes": 15,
+  "benign_rows": 2273097,
+  "attack_rows": 557646,
+  "rows_with_nan_or_inf": 2867,
+  "duplicate_rows": 331200,
+  "constant_columns": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "columns_with_negative_values": [
+    "Init_Win_bytes_backward",
+    "Init_Win_bytes_forward",
+    "Flow IAT Min",
+    "Flow Packets/s",
+    "Flow Duration",
+    "Flow IAT Mean",
+    "Flow IAT Max",
+    "Flow Bytes/s",
+    "Fwd Header Length",
+    "Fwd Header Length.1",
+    "min_seg_size_forward",
+    "Bwd Header Length",
+    "Fwd IAT Min"
+  ],
+  "rare_classes": {
+    "Web Attack - XSS": 652,
+    "Infiltration": 36,
+    "Web Attack - Sql Injection": 21,
+    "Heartbleed": 11
+  }
+}
