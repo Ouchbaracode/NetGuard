@@ -1,7 +1,8 @@
 # NetGuard — Project Progress Report
 
 **Project:** NetGuard — Network Intrusion Detection MLOps Platform  
-**Reference Specification:** `NetGuard_SRS_Technical_Blueprint.pdf` (Version 1.0, 4-week MVP, 2-person team)  
+**Repository:** https://github.com/Ouchbaracode/NetGuard  
+**Reference Specification:** `NetGuard_SRS_Technical_Blueprint.pdf` 
 **Dataset:** CIC-IDS2017 (8 official flow CSV files, ~884.6 MB raw)  
 **Branch:** `dvc-setup`  
 **Last Updated:** 2026-12-24  
