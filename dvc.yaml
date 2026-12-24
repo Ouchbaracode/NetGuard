@@ -14,3 +14,16 @@ stages:
     metrics:
       - script/reports/inspection_summary.json:
           cache: false
+
+  preprocess:
+    cmd: uv run --no-sync python script/preprocess.py
+    deps:
+      - data/raw
+      - script/preprocess.py
+    outs:
+      - data/processed/train.csv
+      - data/processed/val.csv
+      - data/processed/test.csv
+    metrics:
+      - data/processed/preprocessing_report.json:
+          cache: false

@@ -41,3 +41,32 @@ stages:
       hash: md5
       md5: 350364c602f77c276c0a0010c36c5d9b
       size: 57
+  preprocess:
+    cmd: uv run --no-sync python script/preprocess.py
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: acf928b43f089e74039fc8dba08e4dd7.dir
+      size: 884645759
+      nfiles: 8
+    - path: script/preprocess.py
+      hash: md5
+      md5: 02147e309e5b5617be2996cf22685475
+      size: 5017
+    outs:
+    - path: data/processed/preprocessing_report.json
+      hash: md5
+      md5: 2991a7302422278fb83e678b635cca96
+      size: 2078
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 71c47d9f2c1055d9aa4e84e0ecf14d06
+      size: 140168591
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 030ef1785a69411554cf885190f58f0f
+      size: 654052947
+    - path: data/processed/val.csv
+      hash: md5
+      md5: 30b0a31288d980c0dc7b4b61151a763c
+      size: 140136103
