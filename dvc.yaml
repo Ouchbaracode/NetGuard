@@ -1,0 +1,16 @@
+stages:
+  inspect_data:
+    cmd: uv run --no-sync python script/inspect_data.py
+    deps:
+      - data/raw
+      - script/inspect_data.py
+    outs:
+      - script/reports/file_summary.csv
+      - script/reports/label_distribution.csv
+      - script/reports/label_by_file.csv
+      - script/reports/nan_inf_columns.csv
+      - script/reports/duplicates_by_label.csv
+      - script/reports/label_distribution.png
+    metrics:
+      - script/reports/inspection_summary.json:
+          cache: false

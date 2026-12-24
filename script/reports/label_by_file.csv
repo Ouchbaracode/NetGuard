@@ -1,9 +1,0 @@
-source_file,BENIGN,Bot,DDoS,DoS GoldenEye,DoS Hulk,DoS Slowhttptest,DoS slowloris,FTP-Patator,Heartbleed,Infiltration,PortScan,SSH-Patator,Web Attack - Brute Force,Web Attack - Sql Injection,Web Attack - XSS
-Friday-WorkingHours-Afternoon-DDos,97718,0,128027,0,0,0,0,0,0,0,0,0,0,0,0
-Friday-WorkingHours-Afternoon-PortScan,127537,0,0,0,0,0,0,0,0,0,158930,0,0,0,0
-Friday-WorkingHours-Morning,189067,1966,0,0,0,0,0,0,0,0,0,0,0,0,0
-Monday-WorkingHours,529918,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Thursday-WorkingHours-Afternoon-Infilteration,288566,0,0,0,0,0,0,0,0,36,0,0,0,0,0
-Thursday-WorkingHours-Morning-WebAttacks,168186,0,0,0,0,0,0,0,0,0,0,0,1507,21,652
-Tuesday-WorkingHours,432074,0,0,0,0,0,0,7938,0,0,0,5897,0,0,0
-Wednesday-workingHours,440031,0,0,10293,231073,5499,5796,0,11,0,0,0,0,0,0

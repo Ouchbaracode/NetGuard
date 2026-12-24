@@ -1,0 +1,43 @@
+schema: '2.0'
+stages:
+  inspect_data:
+    cmd: uv run --no-sync python script/inspect_data.py
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: acf928b43f089e74039fc8dba08e4dd7.dir
+      size: 884645759
+      nfiles: 8
+    - path: script/inspect_data.py
+      hash: md5
+      md5: d7dda486be4ec513b1ea42669b48172e
+      size: 5478
+    outs:
+    - path: script/reports/duplicates_by_label.csv
+      hash: md5
+      md5: efb7f42fff998667a6df3d670867048b
+      size: 601
+    - path: script/reports/file_summary.csv
+      hash: md5
+      md5: a387271fbd0b3101505c6f8a693db36d
+      size: 565
+    - path: script/reports/inspection_summary.json
+      hash: md5
+      md5: 4235696e91d5ef668a10f7b97eb9536a
+      size: 977
+    - path: script/reports/label_by_file.csv
+      hash: md5
+      md5: 9408bb9bbe7cc7333b7ddf3519f3dd35
+      size: 791
+    - path: script/reports/label_distribution.csv
+      hash: md5
+      md5: 605d518fbc630d36b2a0a6b0e58b7fb6
+      size: 609
+    - path: script/reports/label_distribution.png
+      hash: md5
+      md5: 5c99f3991fd6f7144331157f66cc3c25
+      size: 66454
+    - path: script/reports/nan_inf_columns.csv
+      hash: md5
+      md5: 350364c602f77c276c0a0010c36c5d9b
+      size: 57
